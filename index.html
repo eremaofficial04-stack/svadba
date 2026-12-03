@@ -3,17 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Свадьба Жопы и Письки</title>
+<title>Свадьба Елизаветы и Ивана</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
   body {
     font-family: 'Montserrat', sans-serif;
-    background: linear-gradient(160deg, #fdf6f0 0%, #f7e8e0 100%);
-    color: #4a3a35;
+    background: radial-gradient(circle at 50% 0%, #123b2e 0%, #0a1f18 55%, #000000 100%);
+    color: #e8e2d9;
     line-height: 1.7;
     overflow-x: hidden;
+    min-height: 100vh;
   }
 
   .container {
@@ -24,7 +25,7 @@
   }
 
   .ornament {
-    color: #c49a6c;
+    color: #c9a227;
     font-size: 20px;
     letter-spacing: 8px;
     margin: 14px 0;
@@ -35,54 +36,55 @@
     font-weight: 400;
     font-size: 40px;
     line-height: 1.25;
-    color: #7a4a3a;
+    color: #f4efe6;
     margin-top: 8px;
   }
 
   h1 .amp {
     font-style: italic;
-    color: #c49a6c;
+    color: #7d1f2e;
     display: block;
-    font-size: 32px;
+    font-size: 34px;
     margin: 4px 0;
+    text-shadow: 0 0 18px rgba(125, 31, 46, 0.7);
   }
 
   .subtitle {
     font-size: 13px;
     letter-spacing: 4px;
     text-transform: uppercase;
-    color: #a0826d;
+    color: #9fb8a8;
     margin-bottom: 26px;
   }
 
   .date-box {
-    background: #fffdfb;
-    border: 1px solid #e8d5c4;
+    background: linear-gradient(160deg, #10261f 0%, #0b1512 100%);
+    border: 1px solid #1f4a3a;
     border-radius: 16px;
     padding: 22px;
     margin: 26px 0;
-    box-shadow: 0 6px 20px rgba(160, 120, 90, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(201, 162, 39, 0.08);
   }
 
   .date-box .day {
     font-family: 'Playfair Display', serif;
     font-size: 30px;
-    color: #7a4a3a;
+    color: #e8e2d9;
   }
 
   .date-box .weekday {
     font-size: 12px;
     letter-spacing: 3px;
     text-transform: uppercase;
-    color: #b08d70;
+    color: #c9a227;
     margin-top: 6px;
   }
 
   .date-box .time {
     margin-top: 12px;
     font-size: 14px;
-    color: #8a6a58;
-    border-top: 1px dashed #e8d5c4;
+    color: #9fb8a8;
+    border-top: 1px dashed #2a4a3d;
     padding-top: 12px;
   }
 
@@ -94,18 +96,18 @@
     font-family: 'Playfair Display', serif;
     font-weight: 400;
     font-size: 22px;
-    color: #7a4a3a;
+    color: #c9a227;
     margin-bottom: 10px;
   }
 
   .section p {
     font-size: 14.5px;
-    color: #6a5a52;
+    color: #cfc8bd;
   }
 
   .place {
     font-weight: 500;
-    color: #7a4a3a;
+    color: #f4efe6;
     display: block;
     margin-bottom: 4px;
   }
@@ -114,15 +116,19 @@
     display: inline-block;
     margin-top: 8px;
     padding: 12px 28px;
-    background: #c49a6c;
-    color: #fff;
+    background: #7d1f2e;
+    color: #f4efe6;
     text-decoration: none;
     border-radius: 30px;
     font-size: 14px;
     letter-spacing: 1px;
-    transition: background 0.3s;
+    border: 1px solid #a83245;
+    transition: background 0.3s, box-shadow 0.3s;
   }
-  .btn:hover { background: #a8825a; }
+  .btn:hover {
+    background: #9a2639;
+    box-shadow: 0 0 20px rgba(168, 50, 69, 0.5);
+  }
 
   .timer {
     display: flex;
@@ -132,8 +138,8 @@
   }
 
   .timer div {
-    background: #fffdfb;
-    border: 1px solid #e8d5c4;
+    background: #0f1f1a;
+    border: 1px solid #1f4a3a;
     border-radius: 12px;
     padding: 10px 0;
     min-width: 62px;
@@ -142,19 +148,46 @@
   .timer .num {
     font-family: 'Playfair Display', serif;
     font-size: 22px;
-    color: #7a4a3a;
+    color: #c9a227;
   }
 
   .timer .lbl {
     font-size: 10px;
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: #b08d70;
+    color: #7f9a8c;
+  }
+
+  /* ===== Дресс-код ===== */
+  .palette {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 16px;
+  }
+
+  .swatch {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    border: 2px solid rgba(201, 162, 39, 0.45);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+  }
+
+  .swatch.emerald { background: linear-gradient(160deg, #1f7a5a, #0d3d2c); }
+  .swatch.burgundy { background: linear-gradient(160deg, #a83245, #6b1522); }
+  .swatch.black { background: linear-gradient(160deg, #2a2a2a, #000000); }
+
+  .dress-note {
+    font-size: 13px;
+    color: #9fb8a8;
+    margin-top: 14px;
+    font-style: italic;
   }
 
   .rsvp {
     font-size: 13px;
-    color: #a0826d;
+    color: #9fb8a8;
     margin-top: 34px;
     font-style: italic;
   }
@@ -163,7 +196,7 @@
     margin-top: 40px;
     font-family: 'Playfair Display', serif;
     font-style: italic;
-    color: #b08d70;
+    color: #c9a227;
     font-size: 16px;
   }
 </style>
@@ -201,6 +234,19 @@
     </p>
     <a class="btn" href="https://maps.google.com" target="_blank">Открыть на карте</a>
   </div>
+
+  <!-- ===== ДРЕСС-КОД ===== -->
+  <div class="section">
+    <h2>Дресс-код</h2>
+    <p>Желательно и предпочтительно поддержать нашу цветовую гамму:</p>
+    <div class="palette">
+      <div class="swatch emerald" title="Изумрудный"></div>
+      <div class="swatch burgundy" title="Бургунди"></div>
+      <div class="swatch black" title="Чёрный"></div>
+    </div>
+    <p class="dress-note">Изумрудный · Бургунди · Чёрный — с золотыми аксессуарами</p>
+  </div>
+  <!-- ===== /ДРЕСС-КОД ===== -->
 
   <div class="section">
     <h2>До торжества осталось</h2>
