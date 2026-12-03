@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Свадьба Елизаветы и Ивана</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(160deg, #fdf6f0 0%, #f7e8e0 100%);
+    color: #4a3a35;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  .container {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 32px 22px 60px;
+    text-align: center;
+  }
+
+  .ornament {
+    color: #c49a6c;
+    font-size: 20px;
+    letter-spacing: 8px;
+    margin: 14px 0;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 1.25;
+    color: #7a4a3a;
+    margin-top: 8px;
+  }
+
+  h1 .amp {
+    font-style: italic;
+    color: #c49a6c;
+    display: block;
+    font-size: 32px;
+    margin: 4px 0;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #a0826d;
+    margin-bottom: 26px;
+  }
+
+  .date-box {
+    background: #fffdfb;
+    border: 1px solid #e8d5c4;
+    border-radius: 16px;
+    padding: 22px;
+    margin: 26px 0;
+    box-shadow: 0 6px 20px rgba(160, 120, 90, 0.08);
+  }
+
+  .date-box .day {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #7a4a3a;
+  }
+
+  .date-box .weekday {
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #b08d70;
+    margin-top: 6px;
+  }
+
+  .date-box .time {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #8a6a58;
+    border-top: 1px dashed #e8d5c4;
+    padding-top: 12px;
+  }
+
+  .section {
+    margin: 30px 0;
+  }
+
+  .section h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 22px;
+    color: #7a4a3a;
+    margin-bottom: 10px;
+  }
+
+  .section p {
+    font-size: 14.5px;
+    color: #6a5a52;
+  }
+
+  .place {
+    font-weight: 500;
+    color: #7a4a3a;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .btn {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 12px 28px;
+    background: #c49a6c;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: background 0.3s;
+  }
+  .btn:hover { background: #a8825a; }
+
+  .timer {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 8px;
+  }
+
+  .timer div {
+    background: #fffdfb;
+    border: 1px solid #e8d5c4;
+    border-radius: 12px;
+    padding: 10px 0;
+    min-width: 62px;
+  }
+
+  .timer .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #7a4a3a;
+  }
+
+  .timer .lbl {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #b08d70;
+  }
+
+  .rsvp {
+    font-size: 13px;
+    color: #a0826d;
+    margin-top: 34px;
+    font-style: italic;
+  }
+
+  footer {
+    margin-top: 40px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #b08d70;
+    font-size: 16px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="ornament">✦ ✦ ✦</div>
+  <p class="subtitle">Приглашение на свадьбу</p>
+
+  <h1>
+    Елизавета
+    <span class="amp">&</span>
+    Иван
+  </h1>
+
+  <div class="ornament">❦</div>
+
+  <div class="date-box">
+    <div class="day">14 сентября 2026</div>
+    <div class="weekday">Понедельник</div>
+    <div class="time">Сбор гостей в 15:00 · Начало церемонии в 16:00</div>
+  </div>
+
+  <div class="section">
+    <h2>Дорогие гости!</h2>
+    <p>С радостью приглашаем вас разделить с нами самый счастливый день нашей жизни — день нашей свадьбы.</p>
+  </div>
+
+  <div class="section">
+    <h2>Место проведения</h2>
+    <p>
+      <span class="place">Загородный клуб «Белый сад»</span>
+      г. Москва, ул. Луговая, 12
+    </p>
+    <a class="btn" href="https://maps.google.com" target="_blank">Открыть на карте</a>
+  </div>
+
+  <div class="section">
+    <h2>До торжества осталось</h2>
+    <div class="timer" id="timer">
+      <div><div class="num" id="d">—</div><div class="lbl">дней</div></div>
+      <div><div class="num" id="h">—</div><div class="lbl">часов</div></div>
+      <div><div class="num" id="m">—</div><div class="lbl">минут</div></div>
+      <div><div class="num" id="s">—</div><div class="lbl">секунд</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Подтверждение</h2>
+    <p>Пожалуйста, сообщите о своём присутствии до 1 августа:</p>
+    <a class="btn" href="tel:+79000000000">Позвонить нам</a>
+  </div>
+
+  <p class="rsvp">С любовью, Елизавета и Иван</p>
+
+  <footer>✦ Будем счастливы видеть вас ✦</footer>
+</div>
+
+<script>
+  const target = new Date("2026-09-14T15:00:00");
+  function update() {
+    const diff = target - new Date();
+    if (diff <= 0) {
+      document.getElementById("timer").innerHTML = "<p>Этот день настал!</p>";
+      return;
+    }
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor(diff / 3600000) % 24;
+    const m = Math.floor(diff / 60000) % 60;
+    const s = Math.floor(diff / 1000) % 60;
+    document.getElementById("d").textContent = d;
+    document.getElementById("h").textContent = h;
+    document.getElementById("m").textContent = m;
+    document.getElementById("s").textContent = s;
+  }
+  update();
+  setInterval(update, 1000);
+</script>
+</body>
+</html>
