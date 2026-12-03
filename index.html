@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Свадьба Елизаветы и Ивана</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
   body {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Jost', sans-serif;
     background: radial-gradient(circle at 50% 0%, #123b2e 0%, #0a1f18 55%, #000000 100%);
     color: #e8e2d9;
     line-height: 1.7;
@@ -32,26 +32,30 @@
   }
 
   h1 {
-    font-family: 'Playfair Display', serif;
-    font-weight: 400;
-    font-size: 40px;
-    line-height: 1.25;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 46px;
+    line-height: 1.2;
     color: #f4efe6;
     margin-top: 8px;
+    letter-spacing: 1px;
   }
 
   h1 .amp {
     font-style: italic;
+    font-weight: 400;
     color: #7d1f2e;
     display: block;
-    font-size: 34px;
-    margin: 4px 0;
+    font-size: 38px;
+    margin: 2px 0;
     text-shadow: 0 0 18px rgba(125, 31, 46, 0.7);
   }
 
   .subtitle {
-    font-size: 13px;
-    letter-spacing: 4px;
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    font-size: 12px;
+    letter-spacing: 5px;
     text-transform: uppercase;
     color: #9fb8a8;
     margin-bottom: 26px;
@@ -67,13 +71,17 @@
   }
 
   .date-box .day {
-    font-family: 'Playfair Display', serif;
-    font-size: 30px;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 32px;
     color: #e8e2d9;
+    letter-spacing: 0.5px;
   }
 
   .date-box .weekday {
-    font-size: 12px;
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    font-size: 11px;
     letter-spacing: 3px;
     text-transform: uppercase;
     color: #c9a227;
@@ -83,6 +91,7 @@
   .date-box .time {
     margin-top: 12px;
     font-size: 14px;
+    font-weight: 300;
     color: #9fb8a8;
     border-top: 1px dashed #2a4a3d;
     padding-top: 12px;
@@ -93,20 +102,22 @@
   }
 
   .section h2 {
-    font-family: 'Playfair Display', serif;
-    font-weight: 400;
-    font-size: 22px;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 26px;
     color: #c9a227;
     margin-bottom: 10px;
+    letter-spacing: 0.5px;
   }
 
   .section p {
     font-size: 14.5px;
+    font-weight: 300;
     color: #cfc8bd;
   }
 
   .place {
-    font-weight: 500;
+    font-weight: 400;
     color: #f4efe6;
     display: block;
     margin-bottom: 4px;
@@ -120,42 +131,17 @@
     color: #f4efe6;
     text-decoration: none;
     border-radius: 30px;
-    font-size: 14px;
-    letter-spacing: 1px;
+    font-family: 'Jost', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
     border: 1px solid #a83245;
     transition: background 0.3s, box-shadow 0.3s;
   }
   .btn:hover {
     background: #9a2639;
     box-shadow: 0 0 20px rgba(168, 50, 69, 0.5);
-  }
-
-  .timer {
-    display: flex;
-    justify-content: center;
-    gap: 14px;
-    margin-top: 8px;
-  }
-
-  .timer div {
-    background: #0f1f1a;
-    border: 1px solid #1f4a3a;
-    border-radius: 12px;
-    padding: 10px 0;
-    min-width: 62px;
-  }
-
-  .timer .num {
-    font-family: 'Playfair Display', serif;
-    font-size: 22px;
-    color: #c9a227;
-  }
-
-  .timer .lbl {
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    color: #7f9a8c;
   }
 
   /* ===== Дресс-код ===== */
@@ -180,24 +166,28 @@
 
   .dress-note {
     font-size: 13px;
+    font-weight: 300;
     color: #9fb8a8;
     margin-top: 14px;
     font-style: italic;
   }
 
   .rsvp {
-    font-size: 13px;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 18px;
     color: #9fb8a8;
     margin-top: 34px;
-    font-style: italic;
   }
 
   footer {
     margin-top: 40px;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-style: italic;
     color: #c9a227;
-    font-size: 16px;
+    font-size: 18px;
+    letter-spacing: 0.5px;
   }
 </style>
 </head>
@@ -249,16 +239,6 @@
   <!-- ===== /ДРЕСС-КОД ===== -->
 
   <div class="section">
-    <h2>До торжества осталось</h2>
-    <div class="timer" id="timer">
-      <div><div class="num" id="d">—</div><div class="lbl">дней</div></div>
-      <div><div class="num" id="h">—</div><div class="lbl">часов</div></div>
-      <div><div class="num" id="m">—</div><div class="lbl">минут</div></div>
-      <div><div class="num" id="s">—</div><div class="lbl">секунд</div></div>
-    </div>
-  </div>
-
-  <div class="section">
     <h2>Подтверждение</h2>
     <p>Пожалуйста, сообщите о своём присутствии до 1 августа:</p>
     <a class="btn" href="tel:+79000000000">Позвонить нам</a>
@@ -268,26 +248,5 @@
 
   <footer>✦ Будем счастливы видеть вас ✦</footer>
 </div>
-
-<script>
-  const target = new Date("2026-09-14T15:00:00");
-  function update() {
-    const diff = target - new Date();
-    if (diff <= 0) {
-      document.getElementById("timer").innerHTML = "<p>Этот день настал!</p>";
-      return;
-    }
-    const d = Math.floor(diff / 86400000);
-    const h = Math.floor(diff / 3600000) % 24;
-    const m = Math.floor(diff / 60000) % 60;
-    const s = Math.floor(diff / 1000) % 60;
-    document.getElementById("d").textContent = d;
-    document.getElementById("h").textContent = h;
-    document.getElementById("m").textContent = m;
-    document.getElementById("s").textContent = s;
-  }
-  update();
-  setInterval(update, 1000);
-</script>
 </body>
 </html>
